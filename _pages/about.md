@@ -27,7 +27,7 @@ I am very fortunate to be advised by [Prof. Taisuke Nakata](https://sites.google
 
 Upcoming presentations:
 ===
-* **JSIE Next Generation Workshop** @ Institute of Developing Economies, 19 March 2027
+* **JSIE Next Generation Workshop** @ Institute of Developing Economies (IDE-JETRO), 19 March 2027
 
 Career:
 ===
