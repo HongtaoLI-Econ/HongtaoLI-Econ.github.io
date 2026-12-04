@@ -25,6 +25,10 @@ Research interests: Macroeconomics, Economic Policy, Public Health, and Internat
 I am very fortunate to be advised by [Prof. Taisuke Nakata](https://sites.google.com/site/taisukenakata/), [Prof. Kenichi Ueda](https://sites.google.com/view/kenichi-ueda/home?authuser=0), and [Prof. Ryo Kato](https://www.pp.u-tokyo.ac.jp/en/faculty/kato-ryo-2/) at the University of Tokyo.
 <!---->
 
+Upcoming presentations:
+===
+* **JSIE Next Generation Workshop** @ Institute of Developing Economies, 19 March 2027
+
 Career:
 ===
 * 2026 June - 2027 March: Lecturer, Faculty of Economics at Kanto Gakuen University
