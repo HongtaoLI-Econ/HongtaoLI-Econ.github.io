@@ -25,9 +25,11 @@ Research interests: Macroeconomics, Economic Policy, Public Health, and Internat
 I am very fortunate to be advised by [Prof. Taisuke Nakata](https://sites.google.com/site/taisukenakata/), [Prof. Kenichi Ueda](https://sites.google.com/view/kenichi-ueda/home?authuser=0), and [Prof. Ryo Kato](https://www.pp.u-tokyo.ac.jp/en/faculty/kato-ryo-2/) at the University of Tokyo.
 <!---->
 
+
 Upcoming presentations:
 ===
 * [_JSIE Next Generation Workshop_](https://sites.google.com/view/jsienextgenworkshop/program) @Institute of Developing Economies (IDE-JETRO), 19 March 2027
+
 
 Career:
 ===
@@ -36,7 +38,8 @@ Career:
 Teaching courses: Finance, Pandemic and the Economy, and Sophomore Seminar
 
 
-Publication:
+
+Publications:
 ===
 * "[Transportation Infrastructure and Trade](https://www.sciencedirect.com/science/article/pii/S0922142522000470)" with Zheng Han, _**Japan and the World Economy**_, Vol. 64, 2022, 101162 (Featured in the journal’s ScienceDirect “Top cited” section in August 2025 and “Most downloaded” section in August 2026).
 
