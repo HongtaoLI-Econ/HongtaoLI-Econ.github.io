@@ -8,9 +8,9 @@ date: 2026-04-09
 location: "Tokyo, Japan"
 ---
 
-UTokyo
+The University of Tokyo
 ====== 
-* The University of Tokyo, Graduate School of Public Policy 
+* Graduate School of Public Policy 
   
   * Macroeconomics (Graduate Core) Graduate Teaching Assistant, 2022, 2023, 2024
   * Practice Session for Macroeconomics (Instructor, Graduate Core) Graduate Teaching Fellow, 2022, 2023, 2024
