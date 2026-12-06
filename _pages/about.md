@@ -35,8 +35,6 @@ Career:
 ===
 * 2026 June - 2027 March: Lecturer, Faculty of Economics at Kanto Gakuen University
 
-Teaching courses: Finance, Pandemic and the Economy, and Sophomore Seminar
-
 
 
 Publications:
