@@ -16,7 +16,7 @@ My CV is here: [CV](../files/CV_Hongtao LI_202612.pdf).
 Email: lee.hungtou[at]gmail.com  
 
 
-_I will join the Faculty of Economics at the Kindai University as a Specially Appointed Lecturer (assistant professor) from April 2027._
+_I will join the Faculty of Economics at the Kindai University as a Specially Appointed Lecturer (Assistant Professor) from April 2027._
 
 I am currently a lecturer at the Faculty of Economics at Kanto Gakuen University.
 
