@@ -13,33 +13,27 @@ redirect_from:
 
 Education
 ======
-* Ph.D. in Public Policy, International Finance and Development, the University of Tokyo, 2026 (expected)
+* Ph.D. in Public Policy, the University of Tokyo, 2026
 * M.P.P in Economic Policy, the University of Tokyo, 2021
 * B.S. in Mathematics, Sun Yat-sen University, 2018
 
 Teaching Experience
 ======
 * The University of Tokyo, Graduate School of Public Policy (Graduate Teaching Fellow)
-  * 2024 Autumn: Macroeconomics (Graduate Core)
-  * 2024 Autumn: Practice Session for Macroeconomics (Instructor, Graduate Core)
-  * 2023 Autumn: Macroeconomics (Graduate Core)
-  * 2023 Autumn: Practice Session for Macroeconomics (Instructor, Graduate Core)
-  * 2022 Autumn: Macroeconomics (Graduate Core)
-  * 2022 Autumn: Practice Session for Macroeconomics (Instructor, Graduate Core)
-  * 2020 Autumn: Mathematics for Public Policy (Graduate)
+  * 2023 - 2025: Macroeconomics (Graduate Core)
+  * 2023 - 2025: Practice Session for Macroeconomics (Instructor, Graduate Core)
+  * 2020: Mathematics for Public Policy (Graduate)
   
 Work Experience
 ======
 * 2021 - 2025: Research Assistant
   * The University of Tokyo
   * Research project: Covid-19 and Output in Japan.
-  * Duties included: Epidemiological Macroeconomics model analysis
   * Supervisor: Professor Taisuke Nakata
 
-* 2021 Autumn: Research Assistant
+* 2021: Research Assistant
   * Tongji University
   * Research project: Political Process and Transaction Cost.
-  * Duties included: Estimation analysis
   * Supervisor: Professor Changrong Lu
   
 
