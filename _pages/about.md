@@ -57,9 +57,11 @@ Working Papers:
 
 * "Semiconductor Trade Connectivity and Global Semiconductor Equity-Market Dependence: Evidence from Policy Events" with Bing Pang and Yuanhao Wang (Submitted)
 
+* "Listing Country versus Production Structure: Common-volatility Exposure in the Global Semiconductor Industry" with Bing Pang 
+
 Working in Progress:
 ===
-* "What Is Encoded in COVOL Loadings? Country Structure in the Common Volatility Exposure of Global Semiconductor Firms" with Bing Pang 
+
 
 
 
