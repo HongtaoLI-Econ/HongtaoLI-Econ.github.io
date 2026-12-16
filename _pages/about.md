@@ -32,7 +32,8 @@ I am very fortunate to be advised by [Prof. Taisuke Nakata](https://sites.google
 
 Upcoming presentations:
 ===
-* [_JSIE Next Generation Workshop_](https://sites.google.com/view/jsienextgenworkshop/program) @Institute of Developing Economies (IDE-JETRO), 19 March 2027
+* [JSIE Next Generation Workshop](https://sites.google.com/view/jsienextgenworkshop/program) @Institute of Developing Economies (IDE-JETRO), 19 March 2027
+* [U-OSAKA International Behavioural Public Policy Workshop (IBPPW)](https://www.ibppa.org/event-details/u-osaka-international-behavioural-public-policy-workshop-ibppw) @The University of Osaka (ISER & CiDER), 29–30 March 2027
 
 
 Career:
