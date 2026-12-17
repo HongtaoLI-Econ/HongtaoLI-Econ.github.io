@@ -33,7 +33,8 @@ I am very fortunate to be advised by [Prof. Taisuke Nakata](https://sites.google
 Upcoming presentations:
 ===
 * [JSIE Next Generation Workshop](https://sites.google.com/view/jsienextgenworkshop/program) @Institute of Developing Economies (IDE-JETRO), 19 March 2027
-[U-OSAKA International Behavioural Public Policy Workshop (IBPPW)](https://www.ibppa.org/event-details/u-osaka-international-behavioural-public-policy-workshop-ibppw) @The University of Osaka (ISER & CiDER), 29–30 March 2027
+  
+* [U-OSAKA International Behavioural Public Policy Workshop (IBPPW)](https://www.ibppa.org/event-details/u-osaka-international-behavioural-public-policy-workshop-ibppw) @The University of Osaka (ISER & CiDER), 29–30 March 2027
 
 
 Career:
@@ -56,10 +57,19 @@ Working Papers:
 </span>
   
 * "[Lockdown Policy Rules with a Hospital Capacity Constraint](https://www.carf.e.u-tokyo.ac.jp/en/research/f620/)" with Taisuke Nakata, Hiroki Sakamoto, and Hiroyuki Uneya (Submitted)
+<span style="color: #666666; font-size: 90%;">
+  <em>Presentations:</em> CiDER, The University of Osaka (2025).
+</span>
   
 * "[Balancing Safety, Liquidity, and Yield under Geopolitical Risk: Model-Implied Evidence from BRIC Economies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6856502)" with Changrong Lu, Bing Pang, and Fandi Yu (Resubmitted to _**Emerging Markets Review**_)
 
 * "Semiconductor Trade Connectivity and Global Semiconductor Equity-Market Dependence: Evidence from Policy Events" with Bing Pang and Yuanhao Wang (Submitted)
+<span style="color: #666666; font-size: 90%;">
+  <em>Presentations:</em>
+  <a href="https://sites.google.com/view/jsienextgenworkshop/program"
+     style="color: inherit;">
+    JSIE Next Generation Workshop</a>, IDE-JETRO (2027, scheduled).
+</span>
 
 * "Listing Country versus Production Structure: Common-volatility Exposure in the Global Semiconductor Industry" with Bing Pang 
 
