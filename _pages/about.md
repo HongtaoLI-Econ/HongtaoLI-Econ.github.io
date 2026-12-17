@@ -51,7 +51,7 @@ Publications
 Working Papers
 ===
 * "[Optimal Containment Policy with Private Protection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6479822)" (**Job Market Paper**) (Submitted)<br /><span style="color: #666666; font-size: 90%;">
-  <em>Presentations:</em> U-OSAKA International Behavioural Public Policy Workshop (2027, scheduled).
+  <em>Presentations:</em> [U-OSAKA International Behavioural Public Policy Workshop (IBPPW)](https://sites.google.com/iser.osaka-u.ac.jp/ibppw2027/home) (2027, scheduled).
 </span>
   
 * "[Lockdown Policy Rules with a Hospital Capacity Constraint](https://www.carf.e.u-tokyo.ac.jp/en/research/f620/)" with Taisuke Nakata, Hiroki Sakamoto, and Hiroyuki Uneya (Submitted)<br /> <span style="color: #666666; font-size: 90%;">
