@@ -33,7 +33,7 @@ I am very fortunate to be advised by [Prof. Taisuke Nakata](https://sites.google
 Upcoming presentations:
 ===
 * [JSIE Next Generation Workshop](https://sites.google.com/view/jsienextgenworkshop/program) @Institute of Developing Economies (IDE-JETRO), 19 March 2027
-* [U-OSAKA International Behavioural Public Policy Workshop (IBPPW)](https://www.ibppa.org/event-details/u-osaka-international-behavioural-public-policy-workshop-ibppw) @The University of Osaka (ISER & CiDER), 29–30 March 2027
+[U-OSAKA International Behavioural Public Policy Workshop (IBPPW)](https://www.ibppa.org/event-details/u-osaka-international-behavioural-public-policy-workshop-ibppw) @The University of Osaka (ISER & CiDER), 29–30 March 2027
 
 
 Career:
@@ -51,7 +51,9 @@ Publications:
 Working Papers:
 ===
 * "[Optimal Containment Policy with Private Protection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6479822)" (**Job market paper**) (Submitted)
-** Presentations: U-OSAKA International Behavioural Public Policy Workshop (2027, scheduled).
+<span style="color: #666666; font-size: 90%;">
+  <em>Presentations:</em> U-OSAKA International Behavioural Public Policy Workshop (2027, scheduled).
+</span>
   
 * "[Lockdown Policy Rules with a Hospital Capacity Constraint](https://www.carf.e.u-tokyo.ac.jp/en/research/f620/)" with Taisuke Nakata, Hiroki Sakamoto, and Hiroyuki Uneya (Submitted)
   
