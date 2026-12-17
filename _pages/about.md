@@ -29,7 +29,7 @@ I am very fortunate to be advised by [Prof. Taisuke Nakata](https://sites.google
 <!---->
 
 
-Upcoming presentations:
+Upcoming presentations
 ===
 * [JSIE Next Generation Workshop](https://sites.google.com/view/jsienextgenworkshop/home) @Institute of Developing Economies (IDE-JETRO), 19 March 2027
   
@@ -42,15 +42,15 @@ Career:
 
 
 
-Publications:
+Publications
 ===
 * "[Transportation Infrastructure and Trade](https://www.sciencedirect.com/science/article/pii/S0922142522000470)" with Zheng Han, _**Japan and the World Economy**_, Vol. 64, 2022, 101162 (Featured in the journal’s ScienceDirect “Top cited” section in August 2025 and “Most downloaded” section in August 2026).
 
 * "[A Retrospective Assessment of Short-horizon Real-time COVID-19 Projections in Tokyo](https://link.springer.com/article/10.1186/s12982-026-02965-0)" with Jianing Chu and Taisuke Nakata, _**Discover Public Health**_, Vol. 23, 1554, 2026. [[CARF WP Version (2026)](https://www.carf.e.u-tokyo.ac.jp/research/f623/)]
 
-Working Papers:
+Working Papers
 ===
-* "[Optimal Containment Policy with Private Protection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6479822)" (**Job market paper**) (Submitted)<br /><span style="color: #666666; font-size: 90%;">
+* "[Optimal Containment Policy with Private Protection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6479822)" (**Job Market Paper**) (Submitted)<br /><span style="color: #666666; font-size: 90%;">
   <em>Presentations:</em> U-OSAKA International Behavioural Public Policy Workshop (2027, scheduled).
 </span>
   
@@ -69,8 +69,9 @@ Working Papers:
 
 * "Listing Country versus Production Structure: Common-volatility Exposure in the Global Semiconductor Industry" with Bing Pang 
 
-Working in Progress:
+<!--Work in Progress
 ===
+-->
 
 
 
