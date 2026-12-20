@@ -33,7 +33,7 @@ Upcoming presentations
 ===
 * [JSIE Next Generation Workshop](https://sites.google.com/view/jsienextgenworkshop/home) @Institute of Developing Economies (IDE-JETRO), 19 March 2027
   
-* [U-OSAKA International Behavioural Public Policy Workshop (IBPPW)](https://sites.google.com/iser.osaka-u.ac.jp/ibppw2027/home) @The University of Osaka (ISER & CiDER), 29–30 March 2027
+* [U-OSAKA International Behavioural Public Policy Workshop (IBPPW)](https://sites.google.com/iser.osaka-u.ac.jp/ibppw2027/) @The University of Osaka (ISER & CiDER), 29–30 March 2027
 
 
 Career:
@@ -52,7 +52,7 @@ Working Papers
 ===
 * "[Optimal Containment Policy with Private Protection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6479822)" (**Job Market Paper**) (Submitted)<br /><span style="color: #666666; font-size: 90%;">
   <em>Presentations:</em> 
-  <a href="https://sites.google.com/iser.osaka-u.ac.jp/ibppw2027/home"
+  <a href="https://sites.google.com/iser.osaka-u.ac.jp/ibppw2027/"
      style="color: inherit;">
     U-OSAKA International Behavioural Public Policy Workshop (IBPPW)</a>, the University of Osaka (2027, scheduled).
 </span>
