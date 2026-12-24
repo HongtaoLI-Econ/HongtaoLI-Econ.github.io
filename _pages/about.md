@@ -61,10 +61,7 @@ Working Papers
   <em>Presentations:</em> CiDER, The University of Osaka (2025).
 </span>
   
-* "[Balancing Safety, Liquidity, and Yield under Geopolitical Risk: Model-Implied Evidence from BRIC Economies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6856502)" with Changrong Lu, Bing Pang, and Fandi Yu (Resubmitted to _**Emerging Markets Review**_) <br />
-  <span style="color: #666666; font-size: 90%;">
-  <em>Presentations:</em> 20th East Asia Economic Association International Conference (2025, earlier version presented by a co-author).
-  </span>
+* "Balancing Safety, Liquidity, and Yield under Geopolitical Risk: Model-Implied Evidence from BRIC Economies" with Changrong Lu, Bing Pang, and Fandi Yu (Submitted) 
 
 * "Semiconductor Trade Connectivity and Global Semiconductor Equity-Market Dependence: Evidence from Policy Events" with Bing Pang and Yuanhao Wang (Submitted)<br /> <span style="color: #666666; font-size: 90%;">
   <em>Presentations:</em>
